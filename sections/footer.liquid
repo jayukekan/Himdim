@@ -164,6 +164,60 @@
       white-space: normal !important;
     }
   }
+
+
+
+
+
+
+  #shopify-section-{{ section.id }} .spf-agency__wrap {
+    padding: 0 16px 20px;
+    text-align: center;
+  }
+
+  #shopify-section-{{ section.id }} .spf-agency__link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center !important;
+    gap: 6px;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.25s ease;
+  }
+
+  #shopify-section-{{ section.id }} .spf-agency__link strong {
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  #shopify-section-{{ section.id }} .spf-agency__link svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+  }
+
+  #shopify-section-{{ section.id }} .spf-agency__link:hover {
+    color: #ffffff;
+  }
+
+  #shopify-section-{{ section.id }} .spf-agency__link:hover svg {
+    transform: translate(2px, -2px);
+  }
+
+  @media screen and (max-width: 749px) {
+    #shopify-section-{{ section.id }} .spf-agency__wrap {
+      padding: 4px 16px 20px;
+    }
+
+    #shopify-section-{{ section.id }} .spf-agency__link {
+      font-size: 11px;
+      gap: 4px;
+    }
+  }
 {%- endstyle -%}
 
 <footer class="footer color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding">
@@ -485,6 +539,16 @@
           </div>
         {%- endif -%}
       </div>
+    </div>
+
+
+
+    <div class="spf-agency__wrap">
+      <a class="spf-agency__link" href="https://blueslag.com/" target="_blank" rel="noopener noreferrer">
+        <span>Developed &amp; Marketed by</span>
+        <strong>Blueslag Technologies</strong>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
     </div>
   </div>
 </footer>
